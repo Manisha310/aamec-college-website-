@@ -1,0 +1,358 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+}
+.bg-clr-header{
+    background-color: rgb(140, 92, 185);
+}
+.style li{
+    display: inline;
+    text-decoration: none;
+    padding-left: 30px;
+    font-size: 18px;
+}
+.pad-header1{
+    padding-top: 30px;
+}
+.img-pad{
+    padding: 10px;
+}
+.name-aamec{
+    font-size: 20px;
+}
+.bg-clr-cse{
+    background-color: beige;
+}
+.pad-header2{
+    padding-left: 90px;
+}
+.bg-image-aamec{
+    background-image: linear-gradient(rgba(0, 0, 255, 0.3), rgba(0, 0, 255, 0.3)), url("../images/college.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    background-position: center;
+    height: 500px;
+}
+.pad-for1{
+    padding-top: 50px;
+}
+.padding1{
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.style4 li{
+    display: block;
+    text-decoration: none;
+    line-height:40px;
+}
+.short-line {
+    width: 160px; 
+    height: 2px; 
+    background-color: black; 
+    margin: 20px 0; 
+}
+.short-line2 {
+    width: 100px; 
+    height: 2px; 
+    background-color: black; 
+    margin: 20px 0;
+}
+.short-line3 {
+    width: 100px; 
+    height: 2px; 
+    background-color: black; 
+    margin: 20px 0; 
+}
+.bg-color-footer{
+    background-color: rgb(96, 62, 128);
+}
+.f-weig{
+    font-weight: 50px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.fc-bg-color{
+    background-color:rgb(25,121,169) ;    
+}
+.fc-pad1{
+    padding-left:225px;
+}
+.fc-pad2{
+    padding-top: 20px;
+}
+.fc-pad3{
+    padding-left: 180px;
+}
+.fc-pad4{
+    padding-left: 20px;
+    padding-top: 15px;
+}
+.ad-bg-color{
+    padding: 30px;
+    background: linear-gradient(to right, #191970, #87CEEB);
+}
+.ad-pad2{
+    padding-bottom: 60px;
+}
+.ad-pad1{
+    padding-left: 30px;
+    font-size: 17px;
+}
+.ad-pad-sec{
+    padding-top:90px;
+}
+.pad-p1{
+    padding-top: 50px;
+}
+.bg-color-f{
+    background-color: rgb(177, 120, 231);
+}
+.lb-pad5{
+    padding-bottom: 20px;
+}
+.sticky-header-ind{
+    position: sticky;
+    top: 10px;
+}
+.fc-header{
+    position: sticky; padding-bottom: 50px;
+}
+.lb-border{
+    border-bottom:3px solid black;
+}
+.hi-pad1{
+    padding-top:30px;
+    font-size: 20px;
+    padding-left: 20px;
+}
+.pl-border{
+    border-bottom: 3px solid black;
+}
+.placement-style{
+    padding-top:90px;
+}
+.pl-pad4{
+    padding-top: 60px;
+}
+.faculty-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.faculty-member {
+    background: #9ccbe3;
+    padding: 15px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+.faculty-member:hover {
+    background: #94577d;
+}
+.member-details {
+    margin: 5px 0;
+}
+.button {
+    background: #007BFF;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+.button:hover {
+    background: #62ccc7;
+}
+.text-align-fac{
+    text-align: center;
+}
+
+/* Responsive images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ===== Tablet / Small Laptop ===== */
+@media (max-width: 992px) {
+    .fc-pad1 {
+        padding-left: 60px;
+    }
+    .fc-pad3 {
+        padding-left: 60px;
+    }
+    .pad-header2 {
+        padding-left: 40px;
+    }
+    .style li {
+        padding-left: 15px;
+        font-size: 15px;
+    }
+    .bg-image-aamec {
+        height: 350px;
+    }
+    .ad-pad1 {
+        padding-left: 20px;
+    }
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 768px) {
+    .fc-pad1 {
+        padding-left: 20px;
+        flex-wrap: wrap;
+        justify-content: center !important;
+    }
+    .fc-pad3 {
+        padding-left: 0;
+        text-align: center;
+    }
+    .fc-pad2 h3 {
+        font-size: 18px;
+    }
+    .fc-pad2 h5 {
+        font-size: 14px;
+    }
+    .fc-pad4 {
+        padding-left: 0;
+    }
+    .pad-header2 {
+        padding-left: 20px;
+    }
+    .name-aamec {
+        font-size: 16px;
+    }
+    .style li {
+        display: inline-block;
+        padding: 5px 10px;
+        font-size: 14px;
+    }
+    .bg-image-aamec {
+        height: 250px;
+    }
+    .ad-bg-color {
+        padding: 20px 15px;
+    }
+    .ad-bg-color .d-flex {
+        flex-wrap: wrap;
+    }
+    .ad-pad1 {
+        padding-left: 0;
+        padding-top: 15px;
+    }
+    .hi-pad1 {
+        padding-left: 0;
+        padding-top: 20px;
+    }
+    .container .d-flex.justify-content-around,
+    .container .d-flex.justify-content-evenly {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+    .pl-pad4 {
+        flex-wrap: wrap;
+        gap: 30px;
+        justify-content: center !important;
+    }
+    .placement-style {
+        padding-top: 40px;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+    body {
+        padding: 0;
+    }
+    .fc-header {
+        padding-bottom: 20px;
+    }
+    .ad-pad-sec {
+        padding-top: 40px;
+    }
+    .pad-for1 {
+        padding-top: 25px;
+    }
+    .pad-p1 {
+        padding-top: 25px;
+    }
+}
+
+/* ===== Small Mobile ===== */
+@media (max-width: 576px) {
+    .fc-pad1 {
+        padding-left: 10px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .fc-pad2 h3 {
+        font-size: 16px;
+    }
+    .fc-pad2 h5 {
+        font-size: 13px;
+    }
+    .fc-pad4 {
+        padding-top: 5px;
+    }
+    .bg-clr-header .d-flex {
+        flex-wrap: wrap;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .pad-header1 {
+        padding-top: 10px;
+        padding-bottom: 15px;
+    }
+    .style {
+        padding-left: 0;
+    }
+    .style li {
+        display: inline-block;
+        padding: 3px 8px;
+        font-size: 13px;
+    }
+    .bg-image-aamec {
+        height: 200px;
+    }
+    .bg-clr-cse .d-flex {
+        justify-content: center !important;
+    }
+    .pad-header2 {
+        padding-left: 0;
+    }
+    .lb-border {
+        font-size: 18px;
+    }
+    .fc-header .d-flex.justify-content-evenly {
+        flex-direction: column;
+    }
+    .ad-pad2 {
+        padding-bottom: 30px;
+    }
+    .short-line, .short-line2, .short-line3 {
+        margin: 10px auto;
+    }
+}
+
+/* Footer responsive fix */
+@media (max-width: 768px) {
+    footer .d-flex {
+        flex-wrap: wrap;
+    }
+    footer .d-flex > div {
+        padding: 30px 20px !important;
+        flex: 1 1 50%;
+        min-width: 200px;
+    }
+}
+@media (max-width: 576px) {
+    footer .d-flex > div {
+        flex: 1 1 100%;
+        padding: 20px !important;
+    }
+}
